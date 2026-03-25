@@ -5,8 +5,8 @@
   "homepage": "https://Blockora-dex.github.io/Tradazone",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
     "test": "vitest run",
     "test:watch": "vitest",
     "lint": "eslint .",
