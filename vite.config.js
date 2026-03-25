@@ -14,4 +14,4 @@ export default defineConfig(({ mode }) => {
       setupFiles: './src/test/setup.js',
     },
   }
-})
+});
